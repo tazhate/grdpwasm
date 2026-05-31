@@ -1,3 +1,11 @@
+proxy/proxy
 static/main.wasm
 static/wasm_exec.js
-proxy/proxy
+
+# Frontend build artifacts — the React UI is built into static/ by `make frontend`
+# (the same way main.wasm is generated, not committed).
+frontend/node_modules
+frontend/dist
+frontend/*.tsbuildinfo
+static/index.html
+static/assets
